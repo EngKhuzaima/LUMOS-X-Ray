@@ -1,0 +1,12 @@
+family,severity,detected,type_correct,acc_drop,severity
+acquisition,mild,1.0,1.0,0.102,0.948
+acquisition,strong,1.0,0.0,0.264,1.0
+concept,mild,0.0,0.0,0.068,0.0
+concept,strong,0.0,0.0,0.15,0.0
+label,mild,0.0,0.0,0.102,0.0
+label,strong,0.0,0.0,0.168,0.0
+none,none,0.0,1.0,0.032,0.0
+spurious,mild,0.0,0.0,0.049,0.0
+spurious,strong,1.0,0.0,0.302,0.11
+view,mild,0.6,0.2,0.11,0.037
+view,strong,1.0,0.0,0.16,1.0

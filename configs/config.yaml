@@ -1,0 +1,47 @@
+# Single source of truth for paths, seeds and shift settings.
+seed: 42
+
+paths:
+  data_root: /kaggle/input/lumos-xray      # local: ./data/lumos (never committed)
+  artifacts: /kaggle/working/artifacts     # model weights, embeddings (.npz)
+  pools_csv: splits/pools.csv
+  manifests: manifests/
+
+split:                     # patient-level, stratified by class
+  pools: {reference: 0.50, target: 0.30, heldout: 0.20}
+  reference_roles: {train: 0.60, id_val: 0.20, id_test: 0.20}
+  target_roles: {ood_val: 0.40, ood_test: 0.60}
+  allow_heldout: false     # set true ONLY on 12 Dec for the final exam
+
+model:
+  arch: resnet18
+  image_size: 224
+  view: AP
+  epochs: 15
+  lr: 1.0e-4
+  batch_size: 32
+  rotation_deg: 5          # NO intensity augmentation (would hide acquisition shift)
+
+shifts:                    # mild / medium / strong
+  acquisition:
+    gamma: [0.85, 0.7, 0.5]
+    noise_sigma: [0.02, 0.05, 0.10]
+    blur_sigma: [0.5, 1.0, 2.0]
+    jpeg_quality: [60, 30, 10]
+  view:
+    lateral_fraction: [0.25, 0.5, 1.0]
+  label:                   # target class mix: normal / osteopenia / osteoporosis
+    mix: [[0.25, 0.30, 0.45], [0.15, 0.25, 0.60], [0.05, 0.15, 0.80]]
+  concept:
+    osteoporosis_cutoff: [-2.0, -1.8, -1.5]   # WHO default is -2.5
+  spurious:
+    q: [0.6, 0.8, 0.95]
+    marker_size: 16
+
+detection:
+  alpha: 0.05              # overall; split across 4 tests in the detector
+  batch_sizes: [10, 20, 50, 100, 200]
+  n_batches_per_point: 100
+  n_permutations: 500
+  pca_dim: 32
+  n_eval_draws: 5

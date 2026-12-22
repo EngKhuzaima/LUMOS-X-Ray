@@ -1,0 +1,7 @@
+-r requirements-ci.txt
+torch>=2.1
+torchvision>=0.16
+matplotlib>=3.7
+seaborn>=0.13
+jupyter
+nbstripout

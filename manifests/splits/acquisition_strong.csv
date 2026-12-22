@@ -1,0 +1,641 @@
+patient_id,image_path,view,label,split_role,family,severity,params
+2,images/002_1.png,AP,1,id_test,acquisition,strong,{}
+4,images/004_1.png,AP,2,id_val,acquisition,strong,{}
+7,images/007_1.png,AP,0,train,acquisition,strong,{}
+8,images/008_1.png,AP,2,id_test,acquisition,strong,{}
+10,images/010_1.png,AP,1,train,acquisition,strong,{}
+12,images/012_1.png,AP,1,train,acquisition,strong,{}
+15,images/015_1.png,AP,0,train,acquisition,strong,{}
+18,images/018_1.png,AP,0,train,acquisition,strong,{}
+19,images/019_1.png,AP,2,train,acquisition,strong,{}
+21,images/021_1.png,AP,1,id_test,acquisition,strong,{}
+24,images/024_1.png,AP,0,train,acquisition,strong,{}
+25,images/025_1.png,AP,1,train,acquisition,strong,{}
+26,images/026_1.png,AP,1,train,acquisition,strong,{}
+28,images/028_1.png,AP,0,train,acquisition,strong,{}
+30,images/030_1.png,AP,1,id_val,acquisition,strong,{}
+35,images/035_1.png,AP,0,id_val,acquisition,strong,{}
+36,images/036_1.png,AP,1,train,acquisition,strong,{}
+37,images/037_1.png,AP,0,train,acquisition,strong,{}
+40,images/040_1.png,AP,2,train,acquisition,strong,{}
+41,images/041_1.png,AP,1,train,acquisition,strong,{}
+43,images/043_1.png,AP,0,id_test,acquisition,strong,{}
+44,images/044_1.png,AP,0,id_val,acquisition,strong,{}
+45,images/045_1.png,AP,2,train,acquisition,strong,{}
+49,images/049_1.png,AP,0,id_test,acquisition,strong,{}
+50,images/050_1.png,AP,1,train,acquisition,strong,{}
+53,images/053_1.png,AP,0,train,acquisition,strong,{}
+54,images/054_1.png,AP,0,train,acquisition,strong,{}
+56,images/056_1.png,AP,2,train,acquisition,strong,{}
+61,images/061_1.png,AP,0,train,acquisition,strong,{}
+62,images/062_1.png,AP,0,train,acquisition,strong,{}
+65,images/065_1.png,AP,0,train,acquisition,strong,{}
+68,images/068_1.png,AP,0,id_val,acquisition,strong,{}
+69,images/069_1.png,AP,2,id_val,acquisition,strong,{}
+73,images/073_1.png,AP,1,train,acquisition,strong,{}
+74,images/074_1.png,AP,2,train,acquisition,strong,{}
+79,images/079_1.png,AP,0,id_val,acquisition,strong,{}
+82,images/082_1.png,AP,2,train,acquisition,strong,{}
+84,images/084_1.png,AP,0,train,acquisition,strong,{}
+88,images/088_1.png,AP,2,id_test,acquisition,strong,{}
+90,images/090_1.png,AP,2,train,acquisition,strong,{}
+92,images/092_1.png,AP,0,train,acquisition,strong,{}
+96,images/096_1.png,AP,2,train,acquisition,strong,{}
+97,images/097_1.png,AP,2,train,acquisition,strong,{}
+98,images/098_1.png,AP,0,train,acquisition,strong,{}
+99,images/099_1.png,AP,2,id_test,acquisition,strong,{}
+100,images/100_1.png,AP,0,train,acquisition,strong,{}
+104,images/104_1.png,AP,1,train,acquisition,strong,{}
+112,images/112_1.png,AP,0,id_val,acquisition,strong,{}
+113,images/113_1.png,AP,1,id_test,acquisition,strong,{}
+114,images/114_1.png,AP,1,id_val,acquisition,strong,{}
+116,images/116_1.png,AP,2,train,acquisition,strong,{}
+117,images/117_1.png,AP,0,train,acquisition,strong,{}
+118,images/118_1.png,AP,1,train,acquisition,strong,{}
+121,images/121_1.png,AP,1,id_val,acquisition,strong,{}
+124,images/124_1.png,AP,0,id_val,acquisition,strong,{}
+126,images/126_1.png,AP,2,train,acquisition,strong,{}
+130,images/130_1.png,AP,2,train,acquisition,strong,{}
+131,images/131_1.png,AP,1,train,acquisition,strong,{}
+132,images/132_1.png,AP,1,id_test,acquisition,strong,{}
+134,images/134_1.png,AP,0,id_test,acquisition,strong,{}
+136,images/136_1.png,AP,1,id_val,acquisition,strong,{}
+139,images/139_1.png,AP,0,id_val,acquisition,strong,{}
+140,images/140_1.png,AP,2,id_val,acquisition,strong,{}
+141,images/141_1.png,AP,2,id_test,acquisition,strong,{}
+144,images/144_1.png,AP,2,id_val,acquisition,strong,{}
+146,images/146_1.png,AP,0,train,acquisition,strong,{}
+147,images/147_1.png,AP,0,id_val,acquisition,strong,{}
+148,images/148_1.png,AP,0,train,acquisition,strong,{}
+149,images/149_1.png,AP,1,train,acquisition,strong,{}
+150,images/150_1.png,AP,2,train,acquisition,strong,{}
+151,images/151_1.png,AP,0,id_val,acquisition,strong,{}
+152,images/152_1.png,AP,0,train,acquisition,strong,{}
+154,images/154_1.png,AP,1,id_val,acquisition,strong,{}
+157,images/157_1.png,AP,2,train,acquisition,strong,{}
+161,images/161_1.png,AP,1,train,acquisition,strong,{}
+162,images/162_1.png,AP,0,train,acquisition,strong,{}
+165,images/165_1.png,AP,2,id_test,acquisition,strong,{}
+167,images/167_1.png,AP,0,id_test,acquisition,strong,{}
+169,images/169_1.png,AP,0,id_val,acquisition,strong,{}
+172,images/172_1.png,AP,0,train,acquisition,strong,{}
+173,images/173_1.png,AP,0,train,acquisition,strong,{}
+175,images/175_1.png,AP,0,train,acquisition,strong,{}
+178,images/178_1.png,AP,0,train,acquisition,strong,{}
+179,images/179_1.png,AP,1,train,acquisition,strong,{}
+183,images/183_1.png,AP,2,id_val,acquisition,strong,{}
+184,images/184_1.png,AP,0,id_test,acquisition,strong,{}
+185,images/185_1.png,AP,1,id_val,acquisition,strong,{}
+188,images/188_1.png,AP,1,train,acquisition,strong,{}
+191,images/191_1.png,AP,2,id_val,acquisition,strong,{}
+194,images/194_1.png,AP,0,id_test,acquisition,strong,{}
+197,images/197_1.png,AP,0,train,acquisition,strong,{}
+199,images/199_1.png,AP,1,train,acquisition,strong,{}
+200,images/200_1.png,AP,0,id_val,acquisition,strong,{}
+201,images/201_1.png,AP,0,train,acquisition,strong,{}
+202,images/202_1.png,AP,2,train,acquisition,strong,{}
+205,images/205_1.png,AP,2,id_test,acquisition,strong,{}
+208,images/208_1.png,AP,0,train,acquisition,strong,{}
+212,images/212_1.png,AP,2,train,acquisition,strong,{}
+213,images/213_1.png,AP,0,id_test,acquisition,strong,{}
+214,images/214_1.png,AP,0,train,acquisition,strong,{}
+218,images/218_1.png,AP,0,train,acquisition,strong,{}
+219,images/219_1.png,AP,0,train,acquisition,strong,{}
+224,images/224_1.png,AP,0,train,acquisition,strong,{}
+230,images/230_1.png,AP,1,id_test,acquisition,strong,{}
+232,images/232_1.png,AP,0,train,acquisition,strong,{}
+233,images/233_1.png,AP,2,id_test,acquisition,strong,{}
+236,images/236_1.png,AP,1,train,acquisition,strong,{}
+237,images/237_1.png,AP,1,id_val,acquisition,strong,{}
+240,images/240_1.png,AP,1,id_val,acquisition,strong,{}
+241,images/241_1.png,AP,2,id_val,acquisition,strong,{}
+242,images/242_1.png,AP,1,id_val,acquisition,strong,{}
+244,images/244_1.png,AP,0,train,acquisition,strong,{}
+247,images/247_1.png,AP,0,id_test,acquisition,strong,{}
+248,images/248_1.png,AP,1,train,acquisition,strong,{}
+249,images/249_1.png,AP,0,train,acquisition,strong,{}
+251,images/251_1.png,AP,0,id_val,acquisition,strong,{}
+252,images/252_1.png,AP,0,id_val,acquisition,strong,{}
+254,images/254_1.png,AP,1,id_val,acquisition,strong,{}
+255,images/255_1.png,AP,0,id_test,acquisition,strong,{}
+256,images/256_1.png,AP,2,train,acquisition,strong,{}
+257,images/257_1.png,AP,0,id_val,acquisition,strong,{}
+258,images/258_1.png,AP,0,train,acquisition,strong,{}
+259,images/259_1.png,AP,2,train,acquisition,strong,{}
+260,images/260_1.png,AP,0,id_test,acquisition,strong,{}
+261,images/261_1.png,AP,2,id_test,acquisition,strong,{}
+262,images/262_1.png,AP,0,train,acquisition,strong,{}
+263,images/263_1.png,AP,1,train,acquisition,strong,{}
+264,images/264_1.png,AP,2,train,acquisition,strong,{}
+265,images/265_1.png,AP,0,train,acquisition,strong,{}
+266,images/266_1.png,AP,0,id_test,acquisition,strong,{}
+267,images/267_1.png,AP,1,id_val,acquisition,strong,{}
+269,images/269_1.png,AP,0,id_val,acquisition,strong,{}
+273,images/273_1.png,AP,1,train,acquisition,strong,{}
+274,images/274_1.png,AP,2,train,acquisition,strong,{}
+278,images/278_1.png,AP,0,train,acquisition,strong,{}
+279,images/279_1.png,AP,0,train,acquisition,strong,{}
+280,images/280_1.png,AP,1,id_test,acquisition,strong,{}
+281,images/281_1.png,AP,1,train,acquisition,strong,{}
+282,images/282_1.png,AP,1,train,acquisition,strong,{}
+283,images/283_1.png,AP,0,train,acquisition,strong,{}
+286,images/286_1.png,AP,0,train,acquisition,strong,{}
+288,images/288_1.png,AP,1,train,acquisition,strong,{}
+292,images/292_1.png,AP,2,train,acquisition,strong,{}
+293,images/293_1.png,AP,2,train,acquisition,strong,{}
+294,images/294_1.png,AP,0,train,acquisition,strong,{}
+295,images/295_1.png,AP,1,train,acquisition,strong,{}
+296,images/296_1.png,AP,1,train,acquisition,strong,{}
+297,images/297_1.png,AP,2,train,acquisition,strong,{}
+299,images/299_1.png,AP,1,train,acquisition,strong,{}
+300,images/300_1.png,AP,1,id_test,acquisition,strong,{}
+302,images/302_1.png,AP,1,train,acquisition,strong,{}
+304,images/304_1.png,AP,2,train,acquisition,strong,{}
+307,images/307_1.png,AP,2,id_val,acquisition,strong,{}
+308,images/308_1.png,AP,1,train,acquisition,strong,{}
+313,images/313_1.png,AP,0,train,acquisition,strong,{}
+314,images/314_1.png,AP,1,train,acquisition,strong,{}
+317,images/317_1.png,AP,0,train,acquisition,strong,{}
+318,images/318_1.png,AP,0,train,acquisition,strong,{}
+321,images/321_1.png,AP,2,train,acquisition,strong,{}
+324,images/324_1.png,AP,0,train,acquisition,strong,{}
+325,images/325_1.png,AP,0,train,acquisition,strong,{}
+327,images/327_1.png,AP,1,id_test,acquisition,strong,{}
+328,images/328_1.png,AP,0,train,acquisition,strong,{}
+329,images/329_1.png,AP,0,id_val,acquisition,strong,{}
+331,images/331_1.png,AP,0,id_test,acquisition,strong,{}
+339,images/339_1.png,AP,1,id_val,acquisition,strong,{}
+341,images/341_1.png,AP,1,train,acquisition,strong,{}
+343,images/343_1.png,AP,2,id_val,acquisition,strong,{}
+345,images/345_1.png,AP,1,id_test,acquisition,strong,{}
+348,images/348_1.png,AP,1,train,acquisition,strong,{}
+349,images/349_1.png,AP,2,train,acquisition,strong,{}
+350,images/350_1.png,AP,0,train,acquisition,strong,{}
+351,images/351_1.png,AP,2,train,acquisition,strong,{}
+356,images/356_1.png,AP,0,id_val,acquisition,strong,{}
+358,images/358_1.png,AP,0,train,acquisition,strong,{}
+360,images/360_1.png,AP,0,id_test,acquisition,strong,{}
+361,images/361_1.png,AP,1,id_test,acquisition,strong,{}
+362,images/362_1.png,AP,0,train,acquisition,strong,{}
+363,images/363_1.png,AP,2,id_val,acquisition,strong,{}
+365,images/365_1.png,AP,1,id_val,acquisition,strong,{}
+366,images/366_1.png,AP,1,id_val,acquisition,strong,{}
+367,images/367_1.png,AP,2,train,acquisition,strong,{}
+368,images/368_1.png,AP,1,train,acquisition,strong,{}
+371,images/371_1.png,AP,2,id_test,acquisition,strong,{}
+374,images/374_1.png,AP,1,train,acquisition,strong,{}
+375,images/375_1.png,AP,2,train,acquisition,strong,{}
+376,images/376_1.png,AP,2,train,acquisition,strong,{}
+379,images/379_1.png,AP,1,id_test,acquisition,strong,{}
+381,images/381_1.png,AP,2,id_val,acquisition,strong,{}
+382,images/382_1.png,AP,2,train,acquisition,strong,{}
+383,images/383_1.png,AP,0,id_test,acquisition,strong,{}
+387,images/387_1.png,AP,1,id_test,acquisition,strong,{}
+389,images/389_1.png,AP,2,train,acquisition,strong,{}
+390,images/390_1.png,AP,1,train,acquisition,strong,{}
+391,images/391_1.png,AP,0,train,acquisition,strong,{}
+392,images/392_1.png,AP,1,train,acquisition,strong,{}
+396,images/396_1.png,AP,1,train,acquisition,strong,{}
+397,images/397_1.png,AP,2,train,acquisition,strong,{}
+399,images/399_1.png,AP,2,train,acquisition,strong,{}
+400,images/400_1.png,AP,2,train,acquisition,strong,{}
+402,images/402_1.png,AP,0,train,acquisition,strong,{}
+404,images/404_1.png,AP,0,train,acquisition,strong,{}
+406,images/406_1.png,AP,2,id_test,acquisition,strong,{}
+409,images/409_1.png,AP,0,train,acquisition,strong,{}
+410,images/410_1.png,AP,1,train,acquisition,strong,{}
+412,images/412_1.png,AP,2,train,acquisition,strong,{}
+413,images/413_1.png,AP,2,train,acquisition,strong,{}
+414,images/414_1.png,AP,1,id_val,acquisition,strong,{}
+415,images/415_1.png,AP,1,id_test,acquisition,strong,{}
+416,images/416_1.png,AP,1,train,acquisition,strong,{}
+419,images/419_1.png,AP,0,train,acquisition,strong,{}
+420,images/420_1.png,AP,0,train,acquisition,strong,{}
+421,images/421_1.png,AP,1,train,acquisition,strong,{}
+423,images/423_1.png,AP,0,train,acquisition,strong,{}
+425,images/425_1.png,AP,1,train,acquisition,strong,{}
+427,images/427_1.png,AP,0,id_test,acquisition,strong,{}
+428,images/428_1.png,AP,2,train,acquisition,strong,{}
+429,images/429_1.png,AP,1,train,acquisition,strong,{}
+430,images/430_1.png,AP,1,train,acquisition,strong,{}
+431,images/431_1.png,AP,0,id_val,acquisition,strong,{}
+432,images/432_1.png,AP,2,id_val,acquisition,strong,{}
+433,images/433_1.png,AP,0,train,acquisition,strong,{}
+434,images/434_1.png,AP,2,id_val,acquisition,strong,{}
+436,images/436_1.png,AP,1,id_test,acquisition,strong,{}
+437,images/437_1.png,AP,1,id_test,acquisition,strong,{}
+439,images/439_1.png,AP,0,train,acquisition,strong,{}
+445,images/445_1.png,AP,1,train,acquisition,strong,{}
+447,images/447_1.png,AP,0,train,acquisition,strong,{}
+449,images/449_1.png,AP,0,id_val,acquisition,strong,{}
+450,images/450_1.png,AP,1,train,acquisition,strong,{}
+451,images/451_1.png,AP,1,id_val,acquisition,strong,{}
+454,images/454_1.png,AP,2,id_val,acquisition,strong,{}
+455,images/455_1.png,AP,0,train,acquisition,strong,{}
+459,images/459_1.png,AP,0,train,acquisition,strong,{}
+460,images/460_1.png,AP,1,train,acquisition,strong,{}
+461,images/461_1.png,AP,2,id_val,acquisition,strong,{}
+464,images/464_1.png,AP,2,id_val,acquisition,strong,{}
+465,images/465_1.png,AP,1,id_test,acquisition,strong,{}
+466,images/466_1.png,AP,1,train,acquisition,strong,{}
+473,images/473_1.png,AP,2,train,acquisition,strong,{}
+475,images/475_1.png,AP,1,id_val,acquisition,strong,{}
+477,images/477_1.png,AP,2,id_val,acquisition,strong,{}
+478,images/478_1.png,AP,0,id_val,acquisition,strong,{}
+480,images/480_1.png,AP,1,train,acquisition,strong,{}
+482,images/482_1.png,AP,1,train,acquisition,strong,{}
+483,images/483_1.png,AP,0,id_val,acquisition,strong,{}
+486,images/486_1.png,AP,1,train,acquisition,strong,{}
+487,images/487_1.png,AP,0,train,acquisition,strong,{}
+488,images/488_1.png,AP,1,id_val,acquisition,strong,{}
+489,images/489_1.png,AP,1,id_test,acquisition,strong,{}
+490,images/490_1.png,AP,1,train,acquisition,strong,{}
+491,images/491_1.png,AP,0,train,acquisition,strong,{}
+492,images/492_1.png,AP,2,train,acquisition,strong,{}
+493,images/493_1.png,AP,1,id_val,acquisition,strong,{}
+494,images/494_1.png,AP,2,train,acquisition,strong,{}
+502,images/502_1.png,AP,1,id_test,acquisition,strong,{}
+510,images/510_1.png,AP,0,train,acquisition,strong,{}
+513,images/513_1.png,AP,0,id_test,acquisition,strong,{}
+514,images/514_1.png,AP,2,train,acquisition,strong,{}
+515,images/515_1.png,AP,0,train,acquisition,strong,{}
+520,images/520_1.png,AP,1,id_val,acquisition,strong,{}
+521,images/521_1.png,AP,1,id_val,acquisition,strong,{}
+522,images/522_1.png,AP,0,id_val,acquisition,strong,{}
+524,images/524_1.png,AP,1,id_test,acquisition,strong,{}
+527,images/527_1.png,AP,0,id_test,acquisition,strong,{}
+529,images/529_1.png,AP,1,train,acquisition,strong,{}
+530,images/530_1.png,AP,0,id_test,acquisition,strong,{}
+531,images/531_1.png,AP,1,train,acquisition,strong,{}
+532,images/532_1.png,AP,1,train,acquisition,strong,{}
+533,images/533_1.png,AP,2,id_test,acquisition,strong,{}
+534,images/534_1.png,AP,1,id_val,acquisition,strong,{}
+536,images/536_1.png,AP,2,train,acquisition,strong,{}
+539,images/539_1.png,AP,2,train,acquisition,strong,{}
+544,images/544_1.png,AP,0,train,acquisition,strong,{}
+546,images/546_1.png,AP,1,train,acquisition,strong,{}
+550,images/550_1.png,AP,2,train,acquisition,strong,{}
+555,images/555_1.png,AP,1,train,acquisition,strong,{}
+557,images/557_1.png,AP,0,train,acquisition,strong,{}
+565,images/565_1.png,AP,1,train,acquisition,strong,{}
+566,images/566_1.png,AP,0,train,acquisition,strong,{}
+567,images/567_1.png,AP,0,id_val,acquisition,strong,{}
+569,images/569_1.png,AP,1,id_val,acquisition,strong,{}
+570,images/570_1.png,AP,1,train,acquisition,strong,{}
+572,images/572_1.png,AP,1,train,acquisition,strong,{}
+573,images/573_1.png,AP,2,id_test,acquisition,strong,{}
+574,images/574_1.png,AP,1,id_test,acquisition,strong,{}
+575,images/575_1.png,AP,1,train,acquisition,strong,{}
+580,images/580_1.png,AP,0,id_test,acquisition,strong,{}
+582,images/582_1.png,AP,1,train,acquisition,strong,{}
+583,images/583_1.png,AP,1,id_test,acquisition,strong,{}
+585,images/585_1.png,AP,0,train,acquisition,strong,{}
+586,images/586_1.png,AP,1,train,acquisition,strong,{}
+587,images/587_1.png,AP,0,id_test,acquisition,strong,{}
+588,images/588_1.png,AP,1,train,acquisition,strong,{}
+589,images/589_1.png,AP,1,id_test,acquisition,strong,{}
+590,images/590_1.png,AP,0,train,acquisition,strong,{}
+592,images/592_1.png,AP,1,id_test,acquisition,strong,{}
+594,images/594_1.png,AP,0,train,acquisition,strong,{}
+597,images/597_1.png,AP,2,train,acquisition,strong,{}
+603,images/603_1.png,AP,1,train,acquisition,strong,{}
+605,images/605_1.png,AP,1,id_val,acquisition,strong,{}
+607,images/607_1.png,AP,0,train,acquisition,strong,{}
+609,images/609_1.png,AP,2,id_test,acquisition,strong,{}
+610,images/610_1.png,AP,1,train,acquisition,strong,{}
+611,images/611_1.png,AP,0,train,acquisition,strong,{}
+613,images/613_1.png,AP,2,train,acquisition,strong,{}
+619,images/619_1.png,AP,0,id_test,acquisition,strong,{}
+620,images/620_1.png,AP,0,train,acquisition,strong,{}
+621,images/621_1.png,AP,1,train,acquisition,strong,{}
+623,images/623_1.png,AP,1,id_val,acquisition,strong,{}
+624,images/624_1.png,AP,0,train,acquisition,strong,{}
+625,images/625_1.png,AP,0,id_test,acquisition,strong,{}
+626,images/626_1.png,AP,2,train,acquisition,strong,{}
+627,images/627_1.png,AP,2,train,acquisition,strong,{}
+631,images/631_1.png,AP,2,train,acquisition,strong,{}
+638,images/638_1.png,AP,1,train,acquisition,strong,{}
+639,images/639_1.png,AP,1,train,acquisition,strong,{}
+643,images/643_1.png,AP,2,train,acquisition,strong,{}
+645,images/645_1.png,AP,0,id_val,acquisition,strong,{}
+646,images/646_1.png,AP,1,train,acquisition,strong,{}
+647,images/647_1.png,AP,0,id_val,acquisition,strong,{}
+652,images/652_1.png,AP,2,train,acquisition,strong,{}
+663,images/663_1.png,AP,1,id_test,acquisition,strong,{}
+666,images/666_1.png,AP,1,id_test,acquisition,strong,{}
+667,images/667_1.png,AP,2,id_test,acquisition,strong,{}
+668,images/668_1.png,AP,2,id_val,acquisition,strong,{}
+671,images/671_1.png,AP,1,train,acquisition,strong,{}
+672,images/672_1.png,AP,0,train,acquisition,strong,{}
+674,images/674_1.png,AP,0,id_val,acquisition,strong,{}
+676,images/676_1.png,AP,2,train,acquisition,strong,{}
+683,images/683_1.png,AP,2,id_val,acquisition,strong,{}
+684,images/684_1.png,AP,1,id_val,acquisition,strong,{}
+685,images/685_1.png,AP,2,id_test,acquisition,strong,{}
+686,images/686_1.png,AP,2,train,acquisition,strong,{}
+688,images/688_1.png,AP,0,id_val,acquisition,strong,{}
+689,images/689_1.png,AP,1,train,acquisition,strong,{}
+690,images/690_1.png,AP,2,train,acquisition,strong,{}
+691,images/691_1.png,AP,1,train,acquisition,strong,{}
+692,images/692_1.png,AP,1,id_test,acquisition,strong,{}
+694,images/694_1.png,AP,0,id_test,acquisition,strong,{}
+696,images/696_1.png,AP,0,train,acquisition,strong,{}
+698,images/698_1.png,AP,1,train,acquisition,strong,{}
+699,images/699_1.png,AP,1,train,acquisition,strong,{}
+700,images/700_1.png,AP,1,id_val,acquisition,strong,{}
+703,images/703_1.png,AP,2,id_val,acquisition,strong,{}
+706,images/706_1.png,AP,1,train,acquisition,strong,{}
+707,images/707_1.png,AP,2,train,acquisition,strong,{}
+708,images/708_1.png,AP,1,train,acquisition,strong,{}
+711,images/711_1.png,AP,2,id_test,acquisition,strong,{}
+712,images/712_1.png,AP,2,train,acquisition,strong,{}
+714,images/714_1.png,AP,0,train,acquisition,strong,{}
+716,images/716_1.png,AP,1,train,acquisition,strong,{}
+717,images/717_1.png,AP,0,id_val,acquisition,strong,{}
+719,images/719_1.png,AP,0,train,acquisition,strong,{}
+720,images/720_1.png,AP,2,id_test,acquisition,strong,{}
+721,images/721_1.png,AP,1,train,acquisition,strong,{}
+723,images/723_1.png,AP,1,train,acquisition,strong,{}
+724,images/724_1.png,AP,1,train,acquisition,strong,{}
+727,images/727_1.png,AP,1,train,acquisition,strong,{}
+729,images/729_1.png,AP,1,train,acquisition,strong,{}
+730,images/730_1.png,AP,2,id_test,acquisition,strong,{}
+732,images/732_1.png,AP,1,id_val,acquisition,strong,{}
+733,images/733_1.png,AP,0,train,acquisition,strong,{}
+734,images/734_1.png,AP,0,id_test,acquisition,strong,{}
+735,images/735_1.png,AP,2,train,acquisition,strong,{}
+736,images/736_1.png,AP,0,id_test,acquisition,strong,{}
+738,images/738_1.png,AP,0,id_test,acquisition,strong,{}
+741,images/741_1.png,AP,1,train,acquisition,strong,{}
+743,images/743_1.png,AP,2,id_test,acquisition,strong,{}
+744,images/744_1.png,AP,1,train,acquisition,strong,{}
+745,images/745_1.png,AP,0,train,acquisition,strong,{}
+746,images/746_1.png,AP,1,id_test,acquisition,strong,{}
+749,images/749_1.png,AP,2,id_test,acquisition,strong,{}
+750,images/750_1.png,AP,1,train,acquisition,strong,{}
+753,images/753_1.png,AP,2,id_test,acquisition,strong,{}
+755,images/755_1.png,AP,0,train,acquisition,strong,{}
+756,images/756_1.png,AP,2,train,acquisition,strong,{}
+757,images/757_1.png,AP,1,id_test,acquisition,strong,{}
+758,images/758_1.png,AP,2,id_val,acquisition,strong,{}
+760,images/760_1.png,AP,2,train,acquisition,strong,{}
+762,images/762_1.png,AP,0,id_test,acquisition,strong,{}
+763,images/763_1.png,AP,2,id_test,acquisition,strong,{}
+765,images/765_1.png,AP,2,train,acquisition,strong,{}
+768,images/768_1.png,AP,2,train,acquisition,strong,{}
+770,images/770_1.png,AP,1,train,acquisition,strong,{}
+775,images/775_1.png,AP,2,train,acquisition,strong,{}
+776,images/776_1.png,AP,2,id_test,acquisition,strong,{}
+777,images/777_1.png,AP,1,id_test,acquisition,strong,{}
+780,images/780_1.png,AP,1,train,acquisition,strong,{}
+783,images/783_1.png,AP,0,id_test,acquisition,strong,{}
+784,images/784_1.png,AP,2,train,acquisition,strong,{}
+785,images/785_1.png,AP,0,id_test,acquisition,strong,{}
+786,images/786_1.png,AP,2,train,acquisition,strong,{}
+792,images/792_1.png,AP,2,train,acquisition,strong,{}
+794,images/794_1.png,AP,2,id_val,acquisition,strong,{}
+795,images/795_1.png,AP,1,id_val,acquisition,strong,{}
+799,images/799_1.png,AP,1,train,acquisition,strong,{}
+800,images/800_1.png,AP,0,train,acquisition,strong,{}
+801,images/801_1.png,AP,2,train,acquisition,strong,{}
+802,images/802_1.png,AP,0,id_val,acquisition,strong,{}
+3,images/003_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 666850475}"
+5,images/005_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 122565509}"
+6,images/006_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 819062979}"
+13,images/013_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 258113074}"
+14,images/014_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 665875815}"
+17,images/017_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 405770727}"
+20,images/020_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 88452487}"
+23,images/023_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 969183948}"
+27,images/027_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 534760889}"
+29,images/029_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 162317124}"
+32,images/032_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 994033817}"
+33,images/033_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 857293673}"
+39,images/039_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 17681201}"
+46,images/046_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 101036396}"
+47,images/047_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 337961948}"
+48,images/048_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 402385601}"
+55,images/055_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 677722817}"
+58,images/058_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 733442130}"
+59,images/059_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 616534171}"
+60,images/060_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 441895267}"
+63,images/063_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 954936163}"
+66,images/066_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 374233370}"
+67,images/067_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 411400780}"
+70,images/070_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 401385393}"
+71,images/071_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 939641811}"
+75,images/075_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 987293604}"
+76,images/076_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 926748692}"
+77,images/077_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 586359154}"
+78,images/078_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 715571741}"
+85,images/085_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 411491529}"
+86,images/086_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 19462110}"
+89,images/089_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 591358051}"
+91,images/091_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 797399299}"
+101,images/101_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 108440062}"
+102,images/102_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 900755188}"
+103,images/103_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 543562810}"
+105,images/105_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 523862819}"
+106,images/106_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 853358890}"
+107,images/107_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 197162688}"
+109,images/109_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 968667658}"
+110,images/110_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 180793230}"
+115,images/115_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 741473633}"
+119,images/119_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 845395138}"
+120,images/120_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 652918522}"
+122,images/122_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 87241093}"
+123,images/123_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 692272219}"
+125,images/125_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 546206428}"
+127,images/127_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 991194125}"
+128,images/128_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 219837229}"
+129,images/129_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 301280337}"
+135,images/135_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 838219357}"
+137,images/137_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 977154476}"
+142,images/142_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 968051655}"
+143,images/143_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 276625113}"
+145,images/145_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 714032588}"
+155,images/155_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 683510122}"
+156,images/156_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 317241729}"
+158,images/158_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 767385168}"
+159,images/159_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 655862998}"
+160,images/160_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 288232266}"
+163,images/163_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 344532403}"
+164,images/164_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 146559550}"
+166,images/166_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 399651470}"
+174,images/174_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 772160590}"
+180,images/180_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 586982202}"
+181,images/181_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 453619381}"
+182,images/182_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 834731943}"
+186,images/186_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 287879600}"
+189,images/189_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 187229095}"
+190,images/190_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 437828912}"
+193,images/193_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 983621585}"
+195,images/195_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 553415233}"
+196,images/196_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 646306913}"
+204,images/204_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 842382932}"
+206,images/206_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 523063892}"
+207,images/207_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 572188862}"
+209,images/209_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 114195508}"
+211,images/211_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 294112251}"
+215,images/215_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 912444095}"
+216,images/216_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 740819654}"
+217,images/217_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 332786835}"
+220,images/220_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 599876434}"
+222,images/222_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 790741056}"
+227,images/227_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 53443551}"
+228,images/228_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 905336752}"
+231,images/231_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 272744128}"
+238,images/238_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 205845737}"
+243,images/243_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 902466820}"
+246,images/246_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 977948121}"
+250,images/250_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 166961515}"
+253,images/253_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 548824719}"
+270,images/270_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 566126182}"
+271,images/271_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 471236434}"
+272,images/272_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 724314165}"
+275,images/275_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 130419442}"
+276,images/276_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 363664014}"
+277,images/277_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 431133713}"
+284,images/284_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 967308662}"
+290,images/290_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 325490707}"
+301,images/301_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 90183830}"
+306,images/306_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 696871801}"
+309,images/309_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 810062753}"
+310,images/310_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 383127830}"
+311,images/311_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 867405608}"
+312,images/312_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 704514892}"
+315,images/315_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 228581311}"
+316,images/316_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 851529841}"
+319,images/319_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 511247549}"
+322,images/322_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 270819356}"
+323,images/323_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 674057482}"
+330,images/330_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 206499304}"
+334,images/334_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 342997451}"
+335,images/335_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 320365899}"
+336,images/336_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 226167769}"
+337,images/337_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 423749325}"
+340,images/340_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 987183861}"
+342,images/342_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 728423798}"
+344,images/344_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 658859886}"
+347,images/347_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 437484174}"
+353,images/353_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 644686616}"
+354,images/354_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 693467295}"
+355,images/355_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 180242889}"
+359,images/359_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 995385686}"
+364,images/364_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 155367776}"
+370,images/370_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 382730972}"
+373,images/373_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 758426196}"
+377,images/377_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 156326623}"
+385,images/385_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 476787375}"
+388,images/388_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 923888098}"
+393,images/393_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 884161742}"
+394,images/394_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 601659196}"
+398,images/398_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 808319422}"
+403,images/403_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 118159367}"
+417,images/417_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 395349190}"
+418,images/418_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 315365990}"
+422,images/422_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 414984792}"
+424,images/424_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 273951315}"
+426,images/426_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 389258089}"
+443,images/443_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 610430467}"
+444,images/444_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 468765081}"
+453,images/453_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 224990892}"
+457,images/457_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 248610244}"
+458,images/458_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 47390826}"
+462,images/462_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 1423601}"
+467,images/467_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 40647342}"
+468,images/468_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 271130585}"
+469,images/469_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 774540541}"
+470,images/470_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 964305807}"
+484,images/484_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 683820814}"
+485,images/485_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 197383559}"
+495,images/495_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 849562246}"
+496,images/496_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 151724164}"
+497,images/497_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 677185765}"
+500,images/500_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 100048238}"
+501,images/501_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 52250910}"
+503,images/503_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 338852623}"
+504,images/504_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 701131546}"
+505,images/505_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 605316555}"
+506,images/506_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 546994111}"
+507,images/507_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 156457274}"
+508,images/508_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 961792798}"
+512,images/512_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 857721034}"
+516,images/516_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 229787300}"
+523,images/523_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 808739196}"
+525,images/525_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 198667122}"
+537,images/537_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 832890481}"
+542,images/542_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 764660022}"
+551,images/551_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 422688268}"
+554,images/554_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 346877674}"
+558,images/558_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 469968284}"
+560,images/560_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 792216370}"
+563,images/563_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 716957379}"
+564,images/564_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 563296811}"
+571,images/571_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 182910591}"
+576,images/576_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 80843620}"
+577,images/577_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 451025375}"
+584,images/584_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 538034196}"
+593,images/593_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 802325685}"
+595,images/595_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 553868935}"
+599,images/599_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 594084168}"
+602,images/602_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 219855922}"
+606,images/606_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 903170965}"
+608,images/608_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 331714086}"
+612,images/612_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 865380664}"
+614,images/614_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 684812157}"
+615,images/615_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 273496195}"
+617,images/617_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 795759744}"
+618,images/618_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 122942030}"
+622,images/622_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 636144072}"
+628,images/628_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 281645729}"
+634,images/634_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 121089354}"
+636,images/636_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 263623456}"
+637,images/637_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 126452423}"
+640,images/640_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 753775651}"
+648,images/648_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 706582700}"
+649,images/649_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 845948171}"
+650,images/650_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 664858962}"
+651,images/651_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 155122996}"
+653,images/653_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 737940531}"
+657,images/657_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 704093333}"
+659,images/659_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 380059586}"
+660,images/660_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 325892600}"
+662,images/662_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 910410030}"
+677,images/677_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 183513579}"
+678,images/678_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 124542230}"
+679,images/679_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 98568956}"
+680,images/680_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 972733373}"
+681,images/681_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 326372084}"
+682,images/682_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 462961614}"
+687,images/687_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 802597590}"
+695,images/695_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 116112475}"
+697,images/697_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 354491142}"
+701,images/701_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 606001781}"
+705,images/705_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 644523459}"
+709,images/709_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 825082826}"
+713,images/713_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 422511245}"
+718,images/718_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 885342336}"
+722,images/722_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 619671510}"
+726,images/726_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 921286859}"
+728,images/728_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 836320430}"
+737,images/737_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 964502278}"
+739,images/739_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 824078862}"
+740,images/740_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 500300227}"
+742,images/742_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 313533876}"
+747,images/747_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 382245144}"
+748,images/748_1.png,AP,0,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 565734100}"
+754,images/754_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 825933726}"
+761,images/761_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 475063551}"
+764,images/764_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 514656811}"
+766,images/766_1.png,AP,2,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 119859204}"
+767,images/767_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 647881501}"
+769,images/769_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 199769497}"
+773,images/773_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 470608596}"
+774,images/774_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 84341396}"
+781,images/781_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 567658385}"
+787,images/787_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 222248007}"
+789,images/789_1.png,AP,1,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 699015712}"
+790,images/790_1.png,AP,0,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 957885764}"
+796,images/796_1.png,AP,1,ood_test,acquisition,strong,"{""level"": 2, ""seed"": 41714908}"
+797,images/797_1.png,AP,2,ood_val,acquisition,strong,"{""level"": 2, ""seed"": 906929342}"

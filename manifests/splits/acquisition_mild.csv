@@ -1,0 +1,641 @@
+patient_id,image_path,view,label,split_role,family,severity,params
+2,images/002_1.png,AP,1,id_test,acquisition,mild,{}
+4,images/004_1.png,AP,2,id_val,acquisition,mild,{}
+7,images/007_1.png,AP,0,train,acquisition,mild,{}
+8,images/008_1.png,AP,2,id_test,acquisition,mild,{}
+10,images/010_1.png,AP,1,train,acquisition,mild,{}
+12,images/012_1.png,AP,1,train,acquisition,mild,{}
+15,images/015_1.png,AP,0,train,acquisition,mild,{}
+18,images/018_1.png,AP,0,train,acquisition,mild,{}
+19,images/019_1.png,AP,2,train,acquisition,mild,{}
+21,images/021_1.png,AP,1,id_test,acquisition,mild,{}
+24,images/024_1.png,AP,0,train,acquisition,mild,{}
+25,images/025_1.png,AP,1,train,acquisition,mild,{}
+26,images/026_1.png,AP,1,train,acquisition,mild,{}
+28,images/028_1.png,AP,0,train,acquisition,mild,{}
+30,images/030_1.png,AP,1,id_val,acquisition,mild,{}
+35,images/035_1.png,AP,0,id_val,acquisition,mild,{}
+36,images/036_1.png,AP,1,train,acquisition,mild,{}
+37,images/037_1.png,AP,0,train,acquisition,mild,{}
+40,images/040_1.png,AP,2,train,acquisition,mild,{}
+41,images/041_1.png,AP,1,train,acquisition,mild,{}
+43,images/043_1.png,AP,0,id_test,acquisition,mild,{}
+44,images/044_1.png,AP,0,id_val,acquisition,mild,{}
+45,images/045_1.png,AP,2,train,acquisition,mild,{}
+49,images/049_1.png,AP,0,id_test,acquisition,mild,{}
+50,images/050_1.png,AP,1,train,acquisition,mild,{}
+53,images/053_1.png,AP,0,train,acquisition,mild,{}
+54,images/054_1.png,AP,0,train,acquisition,mild,{}
+56,images/056_1.png,AP,2,train,acquisition,mild,{}
+61,images/061_1.png,AP,0,train,acquisition,mild,{}
+62,images/062_1.png,AP,0,train,acquisition,mild,{}
+65,images/065_1.png,AP,0,train,acquisition,mild,{}
+68,images/068_1.png,AP,0,id_val,acquisition,mild,{}
+69,images/069_1.png,AP,2,id_val,acquisition,mild,{}
+73,images/073_1.png,AP,1,train,acquisition,mild,{}
+74,images/074_1.png,AP,2,train,acquisition,mild,{}
+79,images/079_1.png,AP,0,id_val,acquisition,mild,{}
+82,images/082_1.png,AP,2,train,acquisition,mild,{}
+84,images/084_1.png,AP,0,train,acquisition,mild,{}
+88,images/088_1.png,AP,2,id_test,acquisition,mild,{}
+90,images/090_1.png,AP,2,train,acquisition,mild,{}
+92,images/092_1.png,AP,0,train,acquisition,mild,{}
+96,images/096_1.png,AP,2,train,acquisition,mild,{}
+97,images/097_1.png,AP,2,train,acquisition,mild,{}
+98,images/098_1.png,AP,0,train,acquisition,mild,{}
+99,images/099_1.png,AP,2,id_test,acquisition,mild,{}
+100,images/100_1.png,AP,0,train,acquisition,mild,{}
+104,images/104_1.png,AP,1,train,acquisition,mild,{}
+112,images/112_1.png,AP,0,id_val,acquisition,mild,{}
+113,images/113_1.png,AP,1,id_test,acquisition,mild,{}
+114,images/114_1.png,AP,1,id_val,acquisition,mild,{}
+116,images/116_1.png,AP,2,train,acquisition,mild,{}
+117,images/117_1.png,AP,0,train,acquisition,mild,{}
+118,images/118_1.png,AP,1,train,acquisition,mild,{}
+121,images/121_1.png,AP,1,id_val,acquisition,mild,{}
+124,images/124_1.png,AP,0,id_val,acquisition,mild,{}
+126,images/126_1.png,AP,2,train,acquisition,mild,{}
+130,images/130_1.png,AP,2,train,acquisition,mild,{}
+131,images/131_1.png,AP,1,train,acquisition,mild,{}
+132,images/132_1.png,AP,1,id_test,acquisition,mild,{}
+134,images/134_1.png,AP,0,id_test,acquisition,mild,{}
+136,images/136_1.png,AP,1,id_val,acquisition,mild,{}
+139,images/139_1.png,AP,0,id_val,acquisition,mild,{}
+140,images/140_1.png,AP,2,id_val,acquisition,mild,{}
+141,images/141_1.png,AP,2,id_test,acquisition,mild,{}
+144,images/144_1.png,AP,2,id_val,acquisition,mild,{}
+146,images/146_1.png,AP,0,train,acquisition,mild,{}
+147,images/147_1.png,AP,0,id_val,acquisition,mild,{}
+148,images/148_1.png,AP,0,train,acquisition,mild,{}
+149,images/149_1.png,AP,1,train,acquisition,mild,{}
+150,images/150_1.png,AP,2,train,acquisition,mild,{}
+151,images/151_1.png,AP,0,id_val,acquisition,mild,{}
+152,images/152_1.png,AP,0,train,acquisition,mild,{}
+154,images/154_1.png,AP,1,id_val,acquisition,mild,{}
+157,images/157_1.png,AP,2,train,acquisition,mild,{}
+161,images/161_1.png,AP,1,train,acquisition,mild,{}
+162,images/162_1.png,AP,0,train,acquisition,mild,{}
+165,images/165_1.png,AP,2,id_test,acquisition,mild,{}
+167,images/167_1.png,AP,0,id_test,acquisition,mild,{}
+169,images/169_1.png,AP,0,id_val,acquisition,mild,{}
+172,images/172_1.png,AP,0,train,acquisition,mild,{}
+173,images/173_1.png,AP,0,train,acquisition,mild,{}
+175,images/175_1.png,AP,0,train,acquisition,mild,{}
+178,images/178_1.png,AP,0,train,acquisition,mild,{}
+179,images/179_1.png,AP,1,train,acquisition,mild,{}
+183,images/183_1.png,AP,2,id_val,acquisition,mild,{}
+184,images/184_1.png,AP,0,id_test,acquisition,mild,{}
+185,images/185_1.png,AP,1,id_val,acquisition,mild,{}
+188,images/188_1.png,AP,1,train,acquisition,mild,{}
+191,images/191_1.png,AP,2,id_val,acquisition,mild,{}
+194,images/194_1.png,AP,0,id_test,acquisition,mild,{}
+197,images/197_1.png,AP,0,train,acquisition,mild,{}
+199,images/199_1.png,AP,1,train,acquisition,mild,{}
+200,images/200_1.png,AP,0,id_val,acquisition,mild,{}
+201,images/201_1.png,AP,0,train,acquisition,mild,{}
+202,images/202_1.png,AP,2,train,acquisition,mild,{}
+205,images/205_1.png,AP,2,id_test,acquisition,mild,{}
+208,images/208_1.png,AP,0,train,acquisition,mild,{}
+212,images/212_1.png,AP,2,train,acquisition,mild,{}
+213,images/213_1.png,AP,0,id_test,acquisition,mild,{}
+214,images/214_1.png,AP,0,train,acquisition,mild,{}
+218,images/218_1.png,AP,0,train,acquisition,mild,{}
+219,images/219_1.png,AP,0,train,acquisition,mild,{}
+224,images/224_1.png,AP,0,train,acquisition,mild,{}
+230,images/230_1.png,AP,1,id_test,acquisition,mild,{}
+232,images/232_1.png,AP,0,train,acquisition,mild,{}
+233,images/233_1.png,AP,2,id_test,acquisition,mild,{}
+236,images/236_1.png,AP,1,train,acquisition,mild,{}
+237,images/237_1.png,AP,1,id_val,acquisition,mild,{}
+240,images/240_1.png,AP,1,id_val,acquisition,mild,{}
+241,images/241_1.png,AP,2,id_val,acquisition,mild,{}
+242,images/242_1.png,AP,1,id_val,acquisition,mild,{}
+244,images/244_1.png,AP,0,train,acquisition,mild,{}
+247,images/247_1.png,AP,0,id_test,acquisition,mild,{}
+248,images/248_1.png,AP,1,train,acquisition,mild,{}
+249,images/249_1.png,AP,0,train,acquisition,mild,{}
+251,images/251_1.png,AP,0,id_val,acquisition,mild,{}
+252,images/252_1.png,AP,0,id_val,acquisition,mild,{}
+254,images/254_1.png,AP,1,id_val,acquisition,mild,{}
+255,images/255_1.png,AP,0,id_test,acquisition,mild,{}
+256,images/256_1.png,AP,2,train,acquisition,mild,{}
+257,images/257_1.png,AP,0,id_val,acquisition,mild,{}
+258,images/258_1.png,AP,0,train,acquisition,mild,{}
+259,images/259_1.png,AP,2,train,acquisition,mild,{}
+260,images/260_1.png,AP,0,id_test,acquisition,mild,{}
+261,images/261_1.png,AP,2,id_test,acquisition,mild,{}
+262,images/262_1.png,AP,0,train,acquisition,mild,{}
+263,images/263_1.png,AP,1,train,acquisition,mild,{}
+264,images/264_1.png,AP,2,train,acquisition,mild,{}
+265,images/265_1.png,AP,0,train,acquisition,mild,{}
+266,images/266_1.png,AP,0,id_test,acquisition,mild,{}
+267,images/267_1.png,AP,1,id_val,acquisition,mild,{}
+269,images/269_1.png,AP,0,id_val,acquisition,mild,{}
+273,images/273_1.png,AP,1,train,acquisition,mild,{}
+274,images/274_1.png,AP,2,train,acquisition,mild,{}
+278,images/278_1.png,AP,0,train,acquisition,mild,{}
+279,images/279_1.png,AP,0,train,acquisition,mild,{}
+280,images/280_1.png,AP,1,id_test,acquisition,mild,{}
+281,images/281_1.png,AP,1,train,acquisition,mild,{}
+282,images/282_1.png,AP,1,train,acquisition,mild,{}
+283,images/283_1.png,AP,0,train,acquisition,mild,{}
+286,images/286_1.png,AP,0,train,acquisition,mild,{}
+288,images/288_1.png,AP,1,train,acquisition,mild,{}
+292,images/292_1.png,AP,2,train,acquisition,mild,{}
+293,images/293_1.png,AP,2,train,acquisition,mild,{}
+294,images/294_1.png,AP,0,train,acquisition,mild,{}
+295,images/295_1.png,AP,1,train,acquisition,mild,{}
+296,images/296_1.png,AP,1,train,acquisition,mild,{}
+297,images/297_1.png,AP,2,train,acquisition,mild,{}
+299,images/299_1.png,AP,1,train,acquisition,mild,{}
+300,images/300_1.png,AP,1,id_test,acquisition,mild,{}
+302,images/302_1.png,AP,1,train,acquisition,mild,{}
+304,images/304_1.png,AP,2,train,acquisition,mild,{}
+307,images/307_1.png,AP,2,id_val,acquisition,mild,{}
+308,images/308_1.png,AP,1,train,acquisition,mild,{}
+313,images/313_1.png,AP,0,train,acquisition,mild,{}
+314,images/314_1.png,AP,1,train,acquisition,mild,{}
+317,images/317_1.png,AP,0,train,acquisition,mild,{}
+318,images/318_1.png,AP,0,train,acquisition,mild,{}
+321,images/321_1.png,AP,2,train,acquisition,mild,{}
+324,images/324_1.png,AP,0,train,acquisition,mild,{}
+325,images/325_1.png,AP,0,train,acquisition,mild,{}
+327,images/327_1.png,AP,1,id_test,acquisition,mild,{}
+328,images/328_1.png,AP,0,train,acquisition,mild,{}
+329,images/329_1.png,AP,0,id_val,acquisition,mild,{}
+331,images/331_1.png,AP,0,id_test,acquisition,mild,{}
+339,images/339_1.png,AP,1,id_val,acquisition,mild,{}
+341,images/341_1.png,AP,1,train,acquisition,mild,{}
+343,images/343_1.png,AP,2,id_val,acquisition,mild,{}
+345,images/345_1.png,AP,1,id_test,acquisition,mild,{}
+348,images/348_1.png,AP,1,train,acquisition,mild,{}
+349,images/349_1.png,AP,2,train,acquisition,mild,{}
+350,images/350_1.png,AP,0,train,acquisition,mild,{}
+351,images/351_1.png,AP,2,train,acquisition,mild,{}
+356,images/356_1.png,AP,0,id_val,acquisition,mild,{}
+358,images/358_1.png,AP,0,train,acquisition,mild,{}
+360,images/360_1.png,AP,0,id_test,acquisition,mild,{}
+361,images/361_1.png,AP,1,id_test,acquisition,mild,{}
+362,images/362_1.png,AP,0,train,acquisition,mild,{}
+363,images/363_1.png,AP,2,id_val,acquisition,mild,{}
+365,images/365_1.png,AP,1,id_val,acquisition,mild,{}
+366,images/366_1.png,AP,1,id_val,acquisition,mild,{}
+367,images/367_1.png,AP,2,train,acquisition,mild,{}
+368,images/368_1.png,AP,1,train,acquisition,mild,{}
+371,images/371_1.png,AP,2,id_test,acquisition,mild,{}
+374,images/374_1.png,AP,1,train,acquisition,mild,{}
+375,images/375_1.png,AP,2,train,acquisition,mild,{}
+376,images/376_1.png,AP,2,train,acquisition,mild,{}
+379,images/379_1.png,AP,1,id_test,acquisition,mild,{}
+381,images/381_1.png,AP,2,id_val,acquisition,mild,{}
+382,images/382_1.png,AP,2,train,acquisition,mild,{}
+383,images/383_1.png,AP,0,id_test,acquisition,mild,{}
+387,images/387_1.png,AP,1,id_test,acquisition,mild,{}
+389,images/389_1.png,AP,2,train,acquisition,mild,{}
+390,images/390_1.png,AP,1,train,acquisition,mild,{}
+391,images/391_1.png,AP,0,train,acquisition,mild,{}
+392,images/392_1.png,AP,1,train,acquisition,mild,{}
+396,images/396_1.png,AP,1,train,acquisition,mild,{}
+397,images/397_1.png,AP,2,train,acquisition,mild,{}
+399,images/399_1.png,AP,2,train,acquisition,mild,{}
+400,images/400_1.png,AP,2,train,acquisition,mild,{}
+402,images/402_1.png,AP,0,train,acquisition,mild,{}
+404,images/404_1.png,AP,0,train,acquisition,mild,{}
+406,images/406_1.png,AP,2,id_test,acquisition,mild,{}
+409,images/409_1.png,AP,0,train,acquisition,mild,{}
+410,images/410_1.png,AP,1,train,acquisition,mild,{}
+412,images/412_1.png,AP,2,train,acquisition,mild,{}
+413,images/413_1.png,AP,2,train,acquisition,mild,{}
+414,images/414_1.png,AP,1,id_val,acquisition,mild,{}
+415,images/415_1.png,AP,1,id_test,acquisition,mild,{}
+416,images/416_1.png,AP,1,train,acquisition,mild,{}
+419,images/419_1.png,AP,0,train,acquisition,mild,{}
+420,images/420_1.png,AP,0,train,acquisition,mild,{}
+421,images/421_1.png,AP,1,train,acquisition,mild,{}
+423,images/423_1.png,AP,0,train,acquisition,mild,{}
+425,images/425_1.png,AP,1,train,acquisition,mild,{}
+427,images/427_1.png,AP,0,id_test,acquisition,mild,{}
+428,images/428_1.png,AP,2,train,acquisition,mild,{}
+429,images/429_1.png,AP,1,train,acquisition,mild,{}
+430,images/430_1.png,AP,1,train,acquisition,mild,{}
+431,images/431_1.png,AP,0,id_val,acquisition,mild,{}
+432,images/432_1.png,AP,2,id_val,acquisition,mild,{}
+433,images/433_1.png,AP,0,train,acquisition,mild,{}
+434,images/434_1.png,AP,2,id_val,acquisition,mild,{}
+436,images/436_1.png,AP,1,id_test,acquisition,mild,{}
+437,images/437_1.png,AP,1,id_test,acquisition,mild,{}
+439,images/439_1.png,AP,0,train,acquisition,mild,{}
+445,images/445_1.png,AP,1,train,acquisition,mild,{}
+447,images/447_1.png,AP,0,train,acquisition,mild,{}
+449,images/449_1.png,AP,0,id_val,acquisition,mild,{}
+450,images/450_1.png,AP,1,train,acquisition,mild,{}
+451,images/451_1.png,AP,1,id_val,acquisition,mild,{}
+454,images/454_1.png,AP,2,id_val,acquisition,mild,{}
+455,images/455_1.png,AP,0,train,acquisition,mild,{}
+459,images/459_1.png,AP,0,train,acquisition,mild,{}
+460,images/460_1.png,AP,1,train,acquisition,mild,{}
+461,images/461_1.png,AP,2,id_val,acquisition,mild,{}
+464,images/464_1.png,AP,2,id_val,acquisition,mild,{}
+465,images/465_1.png,AP,1,id_test,acquisition,mild,{}
+466,images/466_1.png,AP,1,train,acquisition,mild,{}
+473,images/473_1.png,AP,2,train,acquisition,mild,{}
+475,images/475_1.png,AP,1,id_val,acquisition,mild,{}
+477,images/477_1.png,AP,2,id_val,acquisition,mild,{}
+478,images/478_1.png,AP,0,id_val,acquisition,mild,{}
+480,images/480_1.png,AP,1,train,acquisition,mild,{}
+482,images/482_1.png,AP,1,train,acquisition,mild,{}
+483,images/483_1.png,AP,0,id_val,acquisition,mild,{}
+486,images/486_1.png,AP,1,train,acquisition,mild,{}
+487,images/487_1.png,AP,0,train,acquisition,mild,{}
+488,images/488_1.png,AP,1,id_val,acquisition,mild,{}
+489,images/489_1.png,AP,1,id_test,acquisition,mild,{}
+490,images/490_1.png,AP,1,train,acquisition,mild,{}
+491,images/491_1.png,AP,0,train,acquisition,mild,{}
+492,images/492_1.png,AP,2,train,acquisition,mild,{}
+493,images/493_1.png,AP,1,id_val,acquisition,mild,{}
+494,images/494_1.png,AP,2,train,acquisition,mild,{}
+502,images/502_1.png,AP,1,id_test,acquisition,mild,{}
+510,images/510_1.png,AP,0,train,acquisition,mild,{}
+513,images/513_1.png,AP,0,id_test,acquisition,mild,{}
+514,images/514_1.png,AP,2,train,acquisition,mild,{}
+515,images/515_1.png,AP,0,train,acquisition,mild,{}
+520,images/520_1.png,AP,1,id_val,acquisition,mild,{}
+521,images/521_1.png,AP,1,id_val,acquisition,mild,{}
+522,images/522_1.png,AP,0,id_val,acquisition,mild,{}
+524,images/524_1.png,AP,1,id_test,acquisition,mild,{}
+527,images/527_1.png,AP,0,id_test,acquisition,mild,{}
+529,images/529_1.png,AP,1,train,acquisition,mild,{}
+530,images/530_1.png,AP,0,id_test,acquisition,mild,{}
+531,images/531_1.png,AP,1,train,acquisition,mild,{}
+532,images/532_1.png,AP,1,train,acquisition,mild,{}
+533,images/533_1.png,AP,2,id_test,acquisition,mild,{}
+534,images/534_1.png,AP,1,id_val,acquisition,mild,{}
+536,images/536_1.png,AP,2,train,acquisition,mild,{}
+539,images/539_1.png,AP,2,train,acquisition,mild,{}
+544,images/544_1.png,AP,0,train,acquisition,mild,{}
+546,images/546_1.png,AP,1,train,acquisition,mild,{}
+550,images/550_1.png,AP,2,train,acquisition,mild,{}
+555,images/555_1.png,AP,1,train,acquisition,mild,{}
+557,images/557_1.png,AP,0,train,acquisition,mild,{}
+565,images/565_1.png,AP,1,train,acquisition,mild,{}
+566,images/566_1.png,AP,0,train,acquisition,mild,{}
+567,images/567_1.png,AP,0,id_val,acquisition,mild,{}
+569,images/569_1.png,AP,1,id_val,acquisition,mild,{}
+570,images/570_1.png,AP,1,train,acquisition,mild,{}
+572,images/572_1.png,AP,1,train,acquisition,mild,{}
+573,images/573_1.png,AP,2,id_test,acquisition,mild,{}
+574,images/574_1.png,AP,1,id_test,acquisition,mild,{}
+575,images/575_1.png,AP,1,train,acquisition,mild,{}
+580,images/580_1.png,AP,0,id_test,acquisition,mild,{}
+582,images/582_1.png,AP,1,train,acquisition,mild,{}
+583,images/583_1.png,AP,1,id_test,acquisition,mild,{}
+585,images/585_1.png,AP,0,train,acquisition,mild,{}
+586,images/586_1.png,AP,1,train,acquisition,mild,{}
+587,images/587_1.png,AP,0,id_test,acquisition,mild,{}
+588,images/588_1.png,AP,1,train,acquisition,mild,{}
+589,images/589_1.png,AP,1,id_test,acquisition,mild,{}
+590,images/590_1.png,AP,0,train,acquisition,mild,{}
+592,images/592_1.png,AP,1,id_test,acquisition,mild,{}
+594,images/594_1.png,AP,0,train,acquisition,mild,{}
+597,images/597_1.png,AP,2,train,acquisition,mild,{}
+603,images/603_1.png,AP,1,train,acquisition,mild,{}
+605,images/605_1.png,AP,1,id_val,acquisition,mild,{}
+607,images/607_1.png,AP,0,train,acquisition,mild,{}
+609,images/609_1.png,AP,2,id_test,acquisition,mild,{}
+610,images/610_1.png,AP,1,train,acquisition,mild,{}
+611,images/611_1.png,AP,0,train,acquisition,mild,{}
+613,images/613_1.png,AP,2,train,acquisition,mild,{}
+619,images/619_1.png,AP,0,id_test,acquisition,mild,{}
+620,images/620_1.png,AP,0,train,acquisition,mild,{}
+621,images/621_1.png,AP,1,train,acquisition,mild,{}
+623,images/623_1.png,AP,1,id_val,acquisition,mild,{}
+624,images/624_1.png,AP,0,train,acquisition,mild,{}
+625,images/625_1.png,AP,0,id_test,acquisition,mild,{}
+626,images/626_1.png,AP,2,train,acquisition,mild,{}
+627,images/627_1.png,AP,2,train,acquisition,mild,{}
+631,images/631_1.png,AP,2,train,acquisition,mild,{}
+638,images/638_1.png,AP,1,train,acquisition,mild,{}
+639,images/639_1.png,AP,1,train,acquisition,mild,{}
+643,images/643_1.png,AP,2,train,acquisition,mild,{}
+645,images/645_1.png,AP,0,id_val,acquisition,mild,{}
+646,images/646_1.png,AP,1,train,acquisition,mild,{}
+647,images/647_1.png,AP,0,id_val,acquisition,mild,{}
+652,images/652_1.png,AP,2,train,acquisition,mild,{}
+663,images/663_1.png,AP,1,id_test,acquisition,mild,{}
+666,images/666_1.png,AP,1,id_test,acquisition,mild,{}
+667,images/667_1.png,AP,2,id_test,acquisition,mild,{}
+668,images/668_1.png,AP,2,id_val,acquisition,mild,{}
+671,images/671_1.png,AP,1,train,acquisition,mild,{}
+672,images/672_1.png,AP,0,train,acquisition,mild,{}
+674,images/674_1.png,AP,0,id_val,acquisition,mild,{}
+676,images/676_1.png,AP,2,train,acquisition,mild,{}
+683,images/683_1.png,AP,2,id_val,acquisition,mild,{}
+684,images/684_1.png,AP,1,id_val,acquisition,mild,{}
+685,images/685_1.png,AP,2,id_test,acquisition,mild,{}
+686,images/686_1.png,AP,2,train,acquisition,mild,{}
+688,images/688_1.png,AP,0,id_val,acquisition,mild,{}
+689,images/689_1.png,AP,1,train,acquisition,mild,{}
+690,images/690_1.png,AP,2,train,acquisition,mild,{}
+691,images/691_1.png,AP,1,train,acquisition,mild,{}
+692,images/692_1.png,AP,1,id_test,acquisition,mild,{}
+694,images/694_1.png,AP,0,id_test,acquisition,mild,{}
+696,images/696_1.png,AP,0,train,acquisition,mild,{}
+698,images/698_1.png,AP,1,train,acquisition,mild,{}
+699,images/699_1.png,AP,1,train,acquisition,mild,{}
+700,images/700_1.png,AP,1,id_val,acquisition,mild,{}
+703,images/703_1.png,AP,2,id_val,acquisition,mild,{}
+706,images/706_1.png,AP,1,train,acquisition,mild,{}
+707,images/707_1.png,AP,2,train,acquisition,mild,{}
+708,images/708_1.png,AP,1,train,acquisition,mild,{}
+711,images/711_1.png,AP,2,id_test,acquisition,mild,{}
+712,images/712_1.png,AP,2,train,acquisition,mild,{}
+714,images/714_1.png,AP,0,train,acquisition,mild,{}
+716,images/716_1.png,AP,1,train,acquisition,mild,{}
+717,images/717_1.png,AP,0,id_val,acquisition,mild,{}
+719,images/719_1.png,AP,0,train,acquisition,mild,{}
+720,images/720_1.png,AP,2,id_test,acquisition,mild,{}
+721,images/721_1.png,AP,1,train,acquisition,mild,{}
+723,images/723_1.png,AP,1,train,acquisition,mild,{}
+724,images/724_1.png,AP,1,train,acquisition,mild,{}
+727,images/727_1.png,AP,1,train,acquisition,mild,{}
+729,images/729_1.png,AP,1,train,acquisition,mild,{}
+730,images/730_1.png,AP,2,id_test,acquisition,mild,{}
+732,images/732_1.png,AP,1,id_val,acquisition,mild,{}
+733,images/733_1.png,AP,0,train,acquisition,mild,{}
+734,images/734_1.png,AP,0,id_test,acquisition,mild,{}
+735,images/735_1.png,AP,2,train,acquisition,mild,{}
+736,images/736_1.png,AP,0,id_test,acquisition,mild,{}
+738,images/738_1.png,AP,0,id_test,acquisition,mild,{}
+741,images/741_1.png,AP,1,train,acquisition,mild,{}
+743,images/743_1.png,AP,2,id_test,acquisition,mild,{}
+744,images/744_1.png,AP,1,train,acquisition,mild,{}
+745,images/745_1.png,AP,0,train,acquisition,mild,{}
+746,images/746_1.png,AP,1,id_test,acquisition,mild,{}
+749,images/749_1.png,AP,2,id_test,acquisition,mild,{}
+750,images/750_1.png,AP,1,train,acquisition,mild,{}
+753,images/753_1.png,AP,2,id_test,acquisition,mild,{}
+755,images/755_1.png,AP,0,train,acquisition,mild,{}
+756,images/756_1.png,AP,2,train,acquisition,mild,{}
+757,images/757_1.png,AP,1,id_test,acquisition,mild,{}
+758,images/758_1.png,AP,2,id_val,acquisition,mild,{}
+760,images/760_1.png,AP,2,train,acquisition,mild,{}
+762,images/762_1.png,AP,0,id_test,acquisition,mild,{}
+763,images/763_1.png,AP,2,id_test,acquisition,mild,{}
+765,images/765_1.png,AP,2,train,acquisition,mild,{}
+768,images/768_1.png,AP,2,train,acquisition,mild,{}
+770,images/770_1.png,AP,1,train,acquisition,mild,{}
+775,images/775_1.png,AP,2,train,acquisition,mild,{}
+776,images/776_1.png,AP,2,id_test,acquisition,mild,{}
+777,images/777_1.png,AP,1,id_test,acquisition,mild,{}
+780,images/780_1.png,AP,1,train,acquisition,mild,{}
+783,images/783_1.png,AP,0,id_test,acquisition,mild,{}
+784,images/784_1.png,AP,2,train,acquisition,mild,{}
+785,images/785_1.png,AP,0,id_test,acquisition,mild,{}
+786,images/786_1.png,AP,2,train,acquisition,mild,{}
+792,images/792_1.png,AP,2,train,acquisition,mild,{}
+794,images/794_1.png,AP,2,id_val,acquisition,mild,{}
+795,images/795_1.png,AP,1,id_val,acquisition,mild,{}
+799,images/799_1.png,AP,1,train,acquisition,mild,{}
+800,images/800_1.png,AP,0,train,acquisition,mild,{}
+801,images/801_1.png,AP,2,train,acquisition,mild,{}
+802,images/802_1.png,AP,0,id_val,acquisition,mild,{}
+3,images/003_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 89250953}"
+5,images/005_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 773956048}"
+6,images/006_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 654571518}"
+13,images/013_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 438878439}"
+14,images/014_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 433015235}"
+17,images/017_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 858597919}"
+20,images/020_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 201469535}"
+23,images/023_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 94177347}"
+27,images/027_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 526478978}"
+29,images/029_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 975622351}"
+32,images/032_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 735752370}"
+33,images/033_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 761139701}"
+39,images/039_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 717477276}"
+46,images/046_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 786064305}"
+47,images/047_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 513226573}"
+48,images/048_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 128113632}"
+55,images/055_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 839748229}"
+58,images/058_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 450385937}"
+59,images/059_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 500351915}"
+60,images/060_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 370798024}"
+63,images/063_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 182549636}"
+66,images/066_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 926764988}"
+67,images/067_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 781567455}"
+70,images/070_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 643865119}"
+71,images/071_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 402414364}"
+75,images/075_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 822761613}"
+76,images/076_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 545429118}"
+77,images/077_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 443414198}"
+78,images/078_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 450459553}"
+85,images/085_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 227238721}"
+86,images/086_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 92135914}"
+89,images/089_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 554584786}"
+91,images/091_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 887889843}"
+101,images/101_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 63817255}"
+102,images/102_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 858291293}"
+103,images/103_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 827631171}"
+105,images/105_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 276759694}"
+106,images/106_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 165229079}"
+107,images/107_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 700522966}"
+109,images/109_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 354525967}"
+110,images/110_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 67920001}"
+115,images/115_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 970698024}"
+119,images/119_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 445687486}"
+120,images/120_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 893121121}"
+122,images/122_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 677919011}"
+123,images/123_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 778383496}"
+125,images/125_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 759899441}"
+127,images/127_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 194638707}"
+128,images/128_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 363906031}"
+129,images/129_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 466721003}"
+135,images/135_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 497791541}"
+137,images/137_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 43803765}"
+142,images/142_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 546569503}"
+143,images/143_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 154289491}"
+145,images/145_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 743375907}"
+155,images/155_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 683048953}"
+156,images/156_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 922527839}"
+158,images/158_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 744762155}"
+159,images/159_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 366642656}"
+160,images/160_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 967509732}"
+163,images/163_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 905535765}"
+164,images/164_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 370459705}"
+166,images/166_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 76343185}"
+174,images/174_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 469555811}"
+180,images/180_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 795679975}"
+181,images/181_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 189471358}"
+182,images/182_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 462940571}"
+186,images/186_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 129921505}"
+189,images/189_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 686478210}"
+190,images/190_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 330196333}"
+193,images/193_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 226909348}"
+195,images/195_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 564499893}"
+196,images/196_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 669813994}"
+204,images/204_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 940306095}"
+206,images/206_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 437151918}"
+207,images/207_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 160688162}"
+209,images/209_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 629764301}"
+211,images/211_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 700265101}"
+215,images/215_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 97226634}"
+216,images/216_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 312366641}"
+217,images/217_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 767843914}"
+220,images/220_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 832259801}"
+222,images/222_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 435216667}"
+227,images/227_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 804764357}"
+228,images/228_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 841691868}"
+231,images/231_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 387478378}"
+238,images/238_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 898087625}"
+243,images/243_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 288328103}"
+246,images/246_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 239557784}"
+250,images/250_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 682495503}"
+253,images/253_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 636761825}"
+270,images/270_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 139752483}"
+271,images/271_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 832736746}"
+272,images/272_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 199908202}"
+275,images/275_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 7362269}"
+276,images/276_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 796842586}"
+277,images/277_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 786924377}"
+284,images/284_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 780364318}"
+290,images/290_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 664850856}"
+301,images/301_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 471567144}"
+306,images/306_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 705165378}"
+309,images/309_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 277121625}"
+310,images/310_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 780729030}"
+311,images/311_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 555646960}"
+312,images/312_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 458915775}"
+315,images/315_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 505606251}"
+316,images/316_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 568741195}"
+319,images/319_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 37262311}"
+322,images/322_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 139796998}"
+323,images/323_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 245481166}"
+330,images/330_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 114530073}"
+334,images/334_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 439613574}"
+335,images/335_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 668402961}"
+336,images/336_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 654428859}"
+337,images/337_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 471096205}"
+340,images/340_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 855080007}"
+342,images/342_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 565236106}"
+344,images/344_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 79197403}"
+347,images/347_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 764998857}"
+353,images/353_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 574600623}"
+354,images/354_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 634718319}"
+355,images/355_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 565373325}"
+359,images/359_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 553579400}"
+364,images/364_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 90566425}"
+370,images/370_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 559207160}"
+373,images/373_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 794912616}"
+377,images/377_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 303950097}"
+385,images/385_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 602838243}"
+388,images/388_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 30817834}"
+393,images/393_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 436717389}"
+394,images/394_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 982738393}"
+398,images/398_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 214584672}"
+403,images/403_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 276548331}"
+417,images/417_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 408528643}"
+418,images/418_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 992665618}"
+422,images/422_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 34692964}"
+424,images/424_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 233939485}"
+426,images/426_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 821674449}"
+443,images/443_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 58302741}"
+444,images/444_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 855670853}"
+453,images/453_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 281383891}"
+457,images/457_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 917652131}"
+458,images/458_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 293593757}"
+462,images/462_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 434316805}"
+467,images/467_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 661916514}"
+468,images/468_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 126280735}"
+469,images/469_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 557032152}"
+470,images/470_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 505015495}"
+484,images/484_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 783898208}"
+485,images/485_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 996106906}"
+495,images/495_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 664313540}"
+496,images/496_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 409186442}"
+497,images/497_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 406386861}"
+500,images/500_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 417958745}"
+501,images/501_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 814020384}"
+503,images/503_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 321215732}"
+504,images/504_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 166972919}"
+505,images/505_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 334291442}"
+506,images/506_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 106142582}"
+507,images/507_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 90047860}"
+508,images/508_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 771552413}"
+512,images/512_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 722359350}"
+516,images/516_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 696770792}"
+523,images/523_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 461877230}"
+525,images/525_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 717058512}"
+537,images/537_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 161271778}"
+542,images/542_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 501044774}"
+551,images/551_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 938051391}"
+554,images/554_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 152312102}"
+558,images/558_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 696320374}"
+560,images/560_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 495625870}"
+563,images/563_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 446156275}"
+564,images/564_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 238766265}"
+571,images/571_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 301512089}"
+576,images/576_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 683700662}"
+577,images/577_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 630282592}"
+584,images/584_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 607196431}"
+593,images/593_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 361812610}"
+595,images/595_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 959692583}"
+599,images/599_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 87649919}"
+602,images/602_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 342590774}"
+606,images/606_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 338943805}"
+608,images/608_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 961897664}"
+612,images/612_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 366263536}"
+614,images/614_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 908580690}"
+615,images/615_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 495065658}"
+617,images/617_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 699707133}"
+618,images/618_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 457417486}"
+622,images/622_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 265869961}"
+628,images/628_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 764229452}"
+634,images/634_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 969176377}"
+636,images/636_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 263524860}"
+637,images/637_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 778750903}"
+640,images/640_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 716890189}"
+648,images/648_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 789006562}"
+649,images/649_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 449361501}"
+650,images/650_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 736919598}"
+651,images/651_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 272241561}"
+653,images/653_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 96390962}"
+657,images/657_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 447023719}"
+659,images/659_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 902602396}"
+660,images/660_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 127576849}"
+662,images/662_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 455776289}"
+677,images/677_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 704032060}"
+678,images/678_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 202363364}"
+679,images/679_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 721616398}"
+680,images/680_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 305956623}"
+681,images/681_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 808660746}"
+682,images/682_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 579219568}"
+687,images/687_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 546907272}"
+695,images/695_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 176772782}"
+697,images/697_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 463205909}"
+701,images/701_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 856614283}"
+705,images/705_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 19523991}"
+709,images/709_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 758519529}"
+713,images/713_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 492762391}"
+718,images/718_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 719462955}"
+722,images/722_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 663298012}"
+726,images/726_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 432093039}"
+728,images/728_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 308667200}"
+737,images/737_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 627308840}"
+739,images/739_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 140224270}"
+740,images/740_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 584097968}"
+742,images/742_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 94694692}"
+747,images/747_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 649846601}"
+748,images/748_1.png,AP,0,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 628745286}"
+754,images/754_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 84444320}"
+761,images/761_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 757487895}"
+764,images/764_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 415807401}"
+766,images/766_1.png,AP,2,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 786886457}"
+767,images/767_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 41614173}"
+769,images/769_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 179456498}"
+773,images/773_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 493990819}"
+774,images/774_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 188225171}"
+781,images/781_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 329861212}"
+787,images/787_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 660599043}"
+789,images/789_1.png,AP,1,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 144524188}"
+790,images/790_1.png,AP,0,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 677702941}"
+796,images/796_1.png,AP,1,ood_test,acquisition,mild,"{""level"": 0, ""seed"": 103402967}"
+797,images/797_1.png,AP,2,ood_val,acquisition,mild,"{""level"": 0, ""seed"": 175185179}"

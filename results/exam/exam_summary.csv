@@ -1,0 +1,6 @@
+,mean +- std over draws,all batches pooled
+auroc,0.860 ± 0.096,0.856
+tpr_at_5fpr,0.824 ± 0.108,0.685
+type_macro_f1,0.145 ± 0.026,0.146
+severity_spearman,0.404 ± 0.106,0.405
+score_vs_acc_drop,0.794 ± 0.110,0.758

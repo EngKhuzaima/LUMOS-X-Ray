@@ -1,0 +1,32 @@
+{
+  "alpha_per_test": 0.006805726259452869,
+  "target_fpr": 0.05,
+  "false_alarm_rate": {
+    "20": 0.02,
+    "50": 0.05,
+    "95": 0.0
+  },
+  "n_batches": 100,
+  "quantiles": {
+    "concept": {
+      "median": 0.09009132702338785,
+      "line": 0.2827275023193928
+    },
+    "covariate": {
+      "median": -0.003262263204372673,
+      "line": 0.010817606467160895
+    },
+    "label": {
+      "median": 0.6285670942628722,
+      "line": 2.2292777722223867
+    },
+    "spurious": {
+      "median": 0.10495775614406846,
+      "line": 0.4309653706465165
+    }
+  },
+  "reference": "id_val AP",
+  "pool": "ood_val AP (no repeats)",
+  "pool_size": 95,
+  "reference_size": 80
+}
